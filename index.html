@@ -23,12 +23,36 @@
     </header>
 
     <main>
-    <section class="hero">
-      <h1>Where colour finds its form</h1>
-      <p>Paintings and sculptures by Mourad Antoun, shaped by hand and made to be lived with.</p>
-      <a class="button" href="gallery.html">View art</a>
-    </section>
-  </main>
+        <section class="hero">
+            <h1>Where colour finds its form</h1>
+            <p>Paintings and sculptures by Mourad Antoun, shaped by hand and made to be lived with.</p>
+            <a class="button" href="gallery.html">View art</a>
+        </section>
+
+        <section class="gallery" aria-label="Featured works">
+            <figure class="slide">
+                <picture>
+                    <source type="image/webp" srcset="images/tavla1-400.webp 400w,
+                      images/tavla1-800.webp 800w,
+                      images/tavla1-1200.webp 1200w" sizes="(min-width: 768px) 560px, 100vw">
+                    <img src="images/tavla1.jpg" alt="Golden wind turbines in an orange field under a dark blue sky">
+                </picture>
+                <figcaption>Lonely</figcaption>
+            </figure>
+
+            <figure class="slide">
+                <picture>
+                    <source type="image/webp" srcset="images/tavla5-400.webp 400w,
+                      images/tavla5-800.webp 800w,
+                      images/tavla5-1200.webp 1200w" sizes="(min-width: 768px) 560px, 100vw">
+                    <img src="images/tavla5.JPG" alt="Yellow flowers field with a gray sky and giants wind turbine">
+                </picture>
+                <figcaption>On The Shoulder Of The Giants</figcaption>
+            </figure>
+
+            <button type="button" id="pause">Pause</button>
+        </section>
+    </main>
 </body>
 
 </html>

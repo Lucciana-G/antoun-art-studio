@@ -213,6 +213,22 @@ header nav.open {
   color: #a84b2f;
 }
 
+.product {
+  width: 90%;
+  max-width: 70rem;
+  margin: 2rem auto;
+}
+
+.product img {
+  display: block;
+  width: 100%;
+}
+
+.price {
+  font-size: 1.5rem;
+  color: #a84b2f;
+}
+
 @media (min-width: 48em) {
   .hero {
     background-image: linear-gradient(#f7f4ef80, #f7f4ef80),
@@ -253,6 +269,13 @@ header nav.open {
 
   .follow {
     order: 1;
+  }
+
+  .product {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
   }
 }
 

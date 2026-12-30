@@ -14,11 +14,11 @@ setInterval(()=>{
         current = (current + 1) % slides.length;
         show();
     }
-}, 4000);
+}, 5000);
 
 button.addEventListener("click", () =>{
     paused = !paused;
-    button.textContent =paused ? "Play" : "Pause";
+    button.textContent =paused ? "Play" : "||";
 });
 
 show();

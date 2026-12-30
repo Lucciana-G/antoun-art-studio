@@ -70,8 +70,14 @@ header nav a {
     url("../images/hero.jpg") type("image/jpeg"));
   }
   header img {
-    width: 15rem;
+    width: 20rem;
   }
+
+  header nav {
+    display: flex;
+    gap: 2rem;
+    margin-right: 2rem;
+}
 }
 
 .button {
@@ -81,4 +87,47 @@ header nav a {
     color: #fff;
     background: #a84b2f;
     text-decoration: none;
+}
+
+/* slidshow */
+.gallery {
+  position: relative;
+  width: 90%;
+  max-width: 40rem;
+  margin: 3rem auto;
+  border: 0.2rem solid #2b2b2b;
+}
+
+.slide {
+  margin: 0;
+}
+
+.slide img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: fill;
+}
+
+.slide figcaption {
+  position: absolute;
+  bottom: 0.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 0.25rem 0.75rem;
+  color: #fff;
+  background: #2b2b2bb3;
+}
+
+#pause {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  border-radius: 0.25rem;
+  color: #fff;
+  background: #2b2b2bb3;
+  cursor: pointer;
 }

@@ -161,7 +161,7 @@ header nav.open {
   display: flex;
 }
 /* Gallery sidans css */
-main h1 {
+.h1-gallery {
   text-align: center;
 }
 
